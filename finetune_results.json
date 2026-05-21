@@ -1,0 +1,23 @@
+{
+  "strategy": "lora",
+  "final_train_loss": 0.1102,
+  "final_val_loss": 0.2599,
+  "epochs": 3,
+  "loss_curve": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6399305001990929,
+      "val_loss": 0.7267363238159444
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2510531102462108,
+      "val_loss": 0.32594869764754364
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.11023883668566474,
+      "val_loss": 0.25991230709812
+    }
+  ]
+}
