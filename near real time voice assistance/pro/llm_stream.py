@@ -14,7 +14,7 @@ import asyncio
 
 try:
     import anthropic
-    _HAS_ANTHROPIC = bool(os.environ.get("ANTHROPIC_API_KEY"))
+    _HAS_ANTHROPIC = bool(os.environ.get("xyz"))
 except ImportError:
     _HAS_ANTHROPIC = False
 

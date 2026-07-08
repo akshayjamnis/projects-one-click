@@ -25,10 +25,10 @@ is flushed and the LLM stream is cancelled before the new turn starts.
 import asyncio
 import sys
 
-from app.barge_in import BargeInController
-from app.turn_detector import TurnDetector
-from app.llm_stream import stream_sentences
-from app.tts_player import TTSPlayer
+from barge_in import BargeInController
+from turn_detector import TurnDetector
+from llm_stream import stream_sentences
+from tts_player import TTSPlayer
 
 turn_detector = TurnDetector()
 tts = TTSPlayer()

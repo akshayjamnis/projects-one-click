@@ -31,7 +31,7 @@ USER_HISTORY = {
 }
 
 
-# ── Feature Engineering ────────────────────────────────────────────────────────
+# ── Feature Engineering 
 
 def encode_features(stock_data: dict) -> np.ndarray:
     """Convert stock attributes into a feature vector."""
